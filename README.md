@@ -12,6 +12,7 @@ AI Content Generator is a Generative AI project that creates different types of 
 - Simple user interface built with Gradio
 - System prompt for consistent writing style
 - Few-shot example to guide the output format
+- Structured JSON output (title, content, hashtags)
 
 ## Technologies Used
 - Python
