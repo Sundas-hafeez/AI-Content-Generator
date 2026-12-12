@@ -10,6 +10,8 @@ AI Content Generator is a Generative AI project that creates different types of 
 - Empty topic validation and error handling
 - AI-powered content generation using Groq API
 - Simple user interface built with Gradio
+- System prompt for consistent writing style
+- Few-shot example to guide the output format
 
 ## Technologies Used
 - Python
